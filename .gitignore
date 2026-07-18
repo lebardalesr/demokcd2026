@@ -1,0 +1,33 @@
+ macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Claude Code
+.claude/settings.local.json
+.claude/cache/
+.claude/logs/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+_pycache_/
+*.pyc
+.venv/
+venv/
+
+# Logs
+*.log
+
+# Archivos temporales
+tmp/
+temp/
